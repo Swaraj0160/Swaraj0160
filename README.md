@@ -40,32 +40,32 @@
 <a href="https://github.com/Swaraj0160/Internship-Management-System"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-Internship-Management-System.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-Internship-Management-System.svg">
-  <img alt="InternHub — University Internship Portal" src="profile/cards/dark/project-Internship-Management-System.svg" width="438">
+  <img alt="InternHub — University Internship Portal" src="profile/cards/dark/project-Internship-Management-System.svg" width="402">
 </picture></a>
 <a href="https://github.com/Swaraj0160/DHARA-Master"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-DHARA-Master.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-DHARA-Master.svg">
-  <img alt="DHARA — Heritage Exploration Platform" src="profile/cards/dark/project-DHARA-Master.svg" width="438">
+  <img alt="DHARA — Heritage Exploration Platform" src="profile/cards/dark/project-DHARA-Master.svg" width="402">
 </picture></a>
 <a href="https://github.com/Swaraj0160/SIH26044-KaushalSetu"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-SIH26044-KaushalSetu.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-SIH26044-KaushalSetu.svg">
-  <img alt="KaushalSetu — Competency Intelligence" src="profile/cards/dark/project-SIH26044-KaushalSetu.svg" width="438">
+  <img alt="KaushalSetu — Competency Intelligence" src="profile/cards/dark/project-SIH26044-KaushalSetu.svg" width="402">
 </picture></a>
 <a href="https://github.com/Swaraj0160/reposentinel-ai"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-reposentinel-ai.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-reposentinel-ai.svg">
-  <img alt="RepoSentinel AI — Dev Security &amp; QA" src="profile/cards/dark/project-reposentinel-ai.svg" width="438">
+  <img alt="RepoSentinel AI — Dev Security &amp; QA" src="profile/cards/dark/project-reposentinel-ai.svg" width="402">
 </picture></a>
 <a href="https://github.com/Swaraj0160/google-classroom-clone"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-google-classroom-clone.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-google-classroom-clone.svg">
-  <img alt="Faculty Classroom Dashboard" src="profile/cards/dark/project-google-classroom-clone.svg" width="438">
+  <img alt="Faculty Classroom Dashboard" src="profile/cards/dark/project-google-classroom-clone.svg" width="402">
 </picture></a>
 <a href="https://github.com/Swaraj0160/Smart-Timetable-System"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/project-Smart-Timetable-System.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/project-Smart-Timetable-System.svg">
-  <img alt="Smart Timetable &amp; Resource Engine" src="profile/cards/dark/project-Smart-Timetable-System.svg" width="438">
+  <img alt="Smart Timetable &amp; Resource Engine" src="profile/cards/dark/project-Smart-Timetable-System.svg" width="402">
 </picture></a>
 </p>
 
@@ -91,17 +91,17 @@
 <a href="https://github.com/Swaraj0160"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-github.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-github.svg">
-  <img alt="GitHub Profile — Swaraj0160" src="profile/cards/dark/link-github.svg" width="284">
+  <img alt="GitHub Profile — Swaraj0160" src="profile/cards/dark/link-github.svg" width="264">
 </picture></a>
 <a href="https://www.linkedin.com/in/swaraj-ingale-12745b332/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-linkedin.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-linkedin.svg">
-  <img alt="LinkedIn Profile — Swaraj Ingale" src="profile/cards/dark/link-linkedin.svg" width="284">
+  <img alt="LinkedIn Profile — Swaraj Ingale" src="profile/cards/dark/link-linkedin.svg" width="264">
 </picture></a>
 <a href="mailto:swaraj0160@gmail.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/link-email.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/light/link-email.svg">
-  <img alt="Email swaraj0160@gmail.com" src="profile/cards/dark/link-email.svg" width="284">
+  <img alt="Email swaraj0160@gmail.com" src="profile/cards/dark/link-email.svg" width="264">
 </picture></a>
 </p>
 
