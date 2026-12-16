@@ -1,0 +1,25 @@
+{
+  "name": "swaraj0160-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Next-generation pixel-art engineering dashboard and SVG automation for Swaraj0160 GitHub profile",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "portraits": "node profile/render-portraits.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "preview:build": "node profile/preview/build-preview.mjs",
+    "preview:serve": "node profile/preview/server.mjs",
+    "test": "node --test tests/profile.test.mjs",
+    "test:visual": "node tests/visual.test.mjs",
+    "build": "npm run fetch && npm run render && npm run validate && npm run preview:build"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1",
+    "sharp": "^0.34.5",
+    "simple-icons": "^16.17.0",
+    "svgo": "^4.0.1",
+    "zod": "^4.3.6"
+  }
+}

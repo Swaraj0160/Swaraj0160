@@ -1,0 +1,175 @@
+{
+  "username": "Swaraj0160",
+  "name": "Swaraj Ingale",
+  "pronouns": "he/him",
+  "headline": "ENGINEER · DEVELOPER · BUILDER",
+  "tagline": "From ideas to real systems.",
+  "footerPrompt": "Build. Learn. Iterate. Ship.",
+  "educationSummary": "B.Tech CSE, MIT-ADT University · BS Data Science, IIT Madras",
+  "focus": "Full-Stack Development, Applied AI, Machine Learning & Data Science",
+  "location": "Pune, Maharashtra, India",
+  "links": {
+    "github": "https://github.com/Swaraj0160",
+    "linkedin": "https://www.linkedin.com/in/swaraj-ingale-12745b332/",
+    "email": "swaraj0160@gmail.com"
+  },
+  "about": {
+    "summary": "Engineering student and builder focused on full-stack web architectures, applied AI workflows, and practical data-driven software systems.",
+    "bullets": [
+      { "icon": "cap", "text": "B.Tech CSE, MIT-ADT University · BS Data Science, IIT Madras" },
+      { "icon": "code", "text": "Focus: Full-Stack Systems, Applied AI & Data Science" },
+      { "icon": "rocket", "text": "Shipped InternHub, DHARA, KaushalSetu & RepoSentinel AI" },
+      { "icon": "target", "text": "Principle: Deterministic engineering first; ship real systems" }
+    ]
+  },
+  "techGroups": [
+    {
+      "category": "Programming Languages",
+      "items": [
+        { "label": "Python", "slug": "python", "color": "#3776AB" },
+        { "label": "TypeScript", "slug": "typescript", "color": "#3178C6" },
+        { "label": "JavaScript", "slug": "javascript", "color": "#F7DF1E" },
+        { "label": "PHP", "slug": "php", "color": "#777BB4" },
+        { "label": "PostgreSQL/SQL", "slug": "postgresql", "color": "#4169E1" },
+        { "label": "C++", "slug": "cplusplus", "color": "#00599C" }
+      ]
+    },
+    {
+      "category": "AI & Data Science",
+      "items": [
+        { "label": "NumPy", "slug": "numpy", "color": "#013243" },
+        { "label": "Pandas", "slug": "pandas", "color": "#150458" },
+        { "label": "scikit-learn", "slug": "scikitlearn", "color": "#F7931E" },
+        { "label": "OpenCV", "slug": "opencv", "color": "#5C3EE8" },
+        { "label": "Gemini AI", "slug": "googlegemini", "color": "#FF8A24" },
+        { "label": "Claude AI", "slug": "anthropic", "color": "#D97757" }
+      ]
+    },
+    {
+      "category": "Full-Stack Development",
+      "items": [
+        { "label": "React", "slug": "react", "color": "#61DAFB" },
+        { "label": "Next.js", "slug": "nextdotjs", "color": "#F0F3F6" },
+        { "label": "Node.js", "slug": "nodedotjs", "color": "#5FA04E" },
+        { "label": "Express", "slug": "express", "color": "#F0F3F6" },
+        { "label": "Tailwind CSS", "slug": "tailwindcss", "color": "#06B6D4" },
+        { "label": "Bootstrap", "slug": "bootstrap", "color": "#7952B3" }
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": [
+        { "label": "PostgreSQL", "slug": "postgresql", "color": "#4169E1" },
+        { "label": "MySQL", "slug": "mysql", "color": "#4479A1" },
+        { "label": "Supabase", "slug": "supabase", "color": "#3FCF8E" },
+        { "label": "Drizzle ORM", "slug": "drizzle", "color": "#C5F74F" }
+      ]
+    },
+    {
+      "category": "Developer Tools",
+      "items": [
+        { "label": "Git", "slug": "git", "color": "#F05032" },
+        { "label": "GitHub", "slug": "github", "color": "#F0F3F6" },
+        { "label": "Vitest", "slug": "vitest", "color": "#6E9F18" },
+        { "label": "Pytest", "slug": "pytest", "color": "#0A9EDC" },
+        { "label": "Vite", "slug": "vite", "color": "#646CFF" }
+      ]
+    },
+    {
+      "category": "Cloud & Deployment",
+      "items": [
+        { "label": "Vercel", "slug": "vercel", "color": "#F0F3F6" },
+        { "label": "Docker", "slug": "docker", "color": "#2496ED" },
+        { "label": "Linux", "slug": "linux", "color": "#FCC624" },
+        { "label": "Streamlit", "slug": "streamlit", "color": "#FF4B4B" }
+      ]
+    }
+  ],
+  "featuredRepos": [
+    {
+      "repo": "Internship-Management-System",
+      "title": "InternHub — University Internship Portal",
+      "flagship": true,
+      "summary": "University-wide internship management platform powering weekly reports, faculty rubric evaluations, and risk insights.",
+      "problem": "Replaced manual spreadsheets and scattered emails for 1,500+ students and 23 faculty at MIT-ADT.",
+      "stack": ["PHP 8", "MySQL", "Bootstrap 5", "Chart.js", "RBAC"],
+      "demoUrl": "https://mitinternship.online/",
+      "caseStudy": {
+        "architecture": "3-tier RBAC (Student / Faculty / Coordinator) + asynchronous AJAX review desk + RiskAnalyzer velocity engine + PhpSpreadsheet/PDF accreditation exports.",
+        "impact": "Deployed in academic production for 1,500+ engineering students and 23 faculty guides."
+      }
+    },
+    {
+      "repo": "DHARA-Master",
+      "title": "DHARA — Heritage Exploration Platform",
+      "flagship": false,
+      "summary": "Evidence-grounded Indian digital heritage game with real-coordinate maps, 3x3 relic puzzles, and citation-locked AI.",
+      "problem": "Bridges dry textbooks and ungrounded fantasy games via a transparent Heritage Truth Layer.",
+      "stack": ["Next.js 16", "React 19", "TypeScript", "Leaflet", "Gemini AI"],
+      "demoUrl": "https://dhara-master.vercel.app/",
+      "caseStudy": {
+        "architecture": "6 playable realms (Pataliputra, Nalanda, Hampi, Varanasi, Madurai, Konark), solvable sliding puzzles, and primary-source VEDA companion.",
+        "impact": "Live public prototype showcasing cultural cartography and verifiable archaeology tags."
+      }
+    },
+    {
+      "repo": "SIH26044-KaushalSetu",
+      "title": "KaushalSetu — Competency Intelligence",
+      "flagship": false,
+      "summary": "7-stage student competency journey with deterministic readiness scoring and explainable role matching.",
+      "problem": "Eliminates opaque ATS black boxes with transparent weighted factor formulas and verified project evidence.",
+      "stack": ["Next.js 16", "Drizzle ORM", "PostgreSQL", "Vitest", "Playwright"],
+      "demoUrl": "https://sih26044-kaushalsetu.vercel.app/",
+      "caseStudy": {
+        "architecture": "Deterministic confidence, DAG prerequisite roadmap, and Σ w_i·f_i candidate-role explainability verified by 39 Vitest + 19 Playwright tests.",
+        "impact": "Built for Smart India Hackathon 2026 (Problem Statement SIH26044)."
+      }
+    },
+    {
+      "repo": "reposentinel-ai",
+      "title": "RepoSentinel AI — Dev Security & QA",
+      "flagship": false,
+      "summary": "Closed-loop security scanner with entropy secret filtering, live OSV.dev CVEs, AST-guarded test synthesis, and SARIF export.",
+      "problem": "Cuts mock-secret alert fatigue and prevents speculative AI fixes via sandbox re-scan verification.",
+      "stack": ["Python 3.11", "Streamlit", "OSV.dev", "Ollama", "SARIF v2.1.0"],
+      "demoUrl": null,
+      "caseStudy": {
+        "architecture": "Prompt-injection evidence delimiter, AST-whitelisted pytest runner (10s clean env), unified diff patching, and 50/50 passing unit tests.",
+        "impact": "Exports OASIS SARIF v2.1.0 natively consumable by GitHub Code Scanning."
+      }
+    },
+    {
+      "repo": "google-classroom-clone",
+      "title": "Faculty Classroom Dashboard",
+      "flagship": false,
+      "summary": "Multi-role academic LMS with chunked Google Drive submissions, automated late-grading tiers, and PDF gradebooks.",
+      "problem": "Solves server file-size bottlenecks and assignment auditability using a resumable Google Drive proxy.",
+      "stack": ["Next.js 15", "Supabase SSR", "Google Drive API", "Chart.js", "jsPDF"],
+      "demoUrl": "https://google-classroom-clone-orpin.vercel.app/",
+      "caseStudy": {
+        "architecture": "Supabase RLS isolation, OAuth 2.0 + Drive service proxy, Mammoth.js DOCX preview, and automated 100%/80%/70% deadline policy.",
+        "impact": "Live Vercel deployment backing institutional classroom streams and rubric analytics."
+      }
+    },
+    {
+      "repo": "Smart-Timetable-System",
+      "title": "Smart Timetable & Resource Engine",
+      "flagship": false,
+      "summary": "Conflict-free university scheduling platform automating faculty workload tracking, room search, and PDF timetable exports.",
+      "problem": "Replaces error-prone master spreadsheets across 68 academic divisions, 195 faculty, and 105 rooms.",
+      "stack": ["PHP", "MySQL", "JavaScript", "Conflict Engine", "PDF Export"],
+      "demoUrl": null,
+      "caseStudy": {
+        "architecture": "Normalized relational schedule graph with cross-slot collision validation, live free-room finder, and institutional print sheets.",
+        "impact": "Evaluated with institutional timetable workflows for conflict-free semester generation."
+      }
+    }
+  ],
+  "timeline": [
+    { "branch": "main", "date": "2024 – 2028", "title": "B.Tech CSE (AI & Analytics) — MIT-ADT University", "tag": "EDUCATION" },
+    { "branch": "feat", "date": "2025 – Present", "title": "BS in Data Science & Applications — IIT Madras", "tag": "DUAL DEGREE" },
+    { "branch": "ship", "date": "Jun – Aug 2025", "title": "Web Developer Intern · Shipped InternHub Portal (MIT-ADT)", "tag": "INTERNSHIP" },
+    { "branch": "feat", "date": "Jul 2026 – Present", "title": "Technical Intern — Laveric Technologies (Full-Stack SaaS)", "tag": "EXPERIENCE" },
+    { "branch": "ship", "date": "2026", "title": "Open-Source Builds: DHARA, KaushalSetu, RepoSentinel AI & GrantLens", "tag": "SYSTEMS" }
+  ]
+}

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="github.com/Swaraj0160" viewBox="0 0 290 56"><style>/* Typography / Pixel assembly: short intro (0-12%), long resting state (12-100%) */
+    @keyframes pxAssemble {
+      0% { opacity: 0; transform: translateY(-6px) scale(0.75); }
+      70% { opacity: 1; transform: translateY(0) scale(1.04); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Subtle warm shimmer pass across completed elements (~8s cycle, active only 15-28%) */
+    @keyframes pxShimmerPass {
+      0%, 14% { transform: translateX(-180px); opacity: 0; }
+      18% { opacity: 0.45; }
+      28% { transform: translateX(920px); opacity: 0.45; }
+      32%, 100% { transform: translateX(920px); opacity: 0; }
+    }
+
+    /* Ambient twinkling background pixels (calm, low contrast, readable &gt;85% resting) */
+    @keyframes pxTwinkle {
+      0%, 78%, 100% { opacity: 0.28; }
+      88% { opacity: 0.92; }
+    }
+
+    /* Left-to-right contribution wave reveal (intro 0-1.6s, stays steady thereafter) */
+    @keyframes pxWaveIn {
+      0% { opacity: 0.12; transform: scale(0.72); }
+      65% { opacity: 1; transform: scale(1.06); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Controlled opacity reveal (never touches CSS transform so SVG translate() stays intact) */
+    @keyframes pxRevealUp {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Git branch path draw */
+    @keyframes pxDrawBranch {
+      0% { stroke-dashoffset: 620; opacity: 0.3; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+
+    /* Gentle cursor blink */
+    @keyframes pxCursor {
+      0%, 49% { opacity: 0.95; }
+      50%, 100% { opacity: 0.15; }
+    }
+
+    /* Subtle laptop screen activity bar */
+    @keyframes pxScreenBar {
+      0%, 80%, 100% { opacity: 0.65; }
+      90% { opacity: 1; }
+    }
+
+    .px-assemble {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+      animation: pxAssemble 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-shimmer {
+      animation: pxShimmerPass 10s ease-in-out infinite;
+    }
+    .px-spark {
+      animation: pxTwinkle 7.5s ease-in-out infinite;
+    }
+    .px-wave {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0.12;
+      animation: pxWaveIn 0.48s ease-out forwards;
+    }
+    .px-fade {
+      opacity: 0;
+      animation: pxRevealUp 0.5s ease-out forwards;
+    }
+    .px-tile {
+      opacity: 0;
+      animation: pxRevealUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-num {
+      opacity: 0;
+      animation: pxRevealUp 0.55s ease-out forwards;
+    }
+    .px-branch {
+      stroke-dasharray: 620;
+      stroke-dashoffset: 620;
+      animation: pxDrawBranch 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-node {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pxAssemble 0.45s ease-out forwards;
+    }
+    .px-blink {
+      animation: pxCursor 1.4s steps(2, start) infinite;
+    }
+    .px-glow {
+      animation: pxScreenBar 6s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .px-assemble, .px-fade, .px-tile, .px-wave, .px-branch, .px-node, .px-num, .px-blink, .px-glow, .px-spark {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      .px-shimmer { display: none !important; }
+    }</style><rect width="289" height="55" x=".5" y=".5" fill="#faf5eb" stroke="#e8d8c5" rx="10"/><rect width="38" height="38" x="8" y="8" fill="#fffdf8" stroke="#e8d8c5" rx="8"/><g><path fill="#262626" d="M27 19c-4.42 0-8 3.58-8 8 0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 35 27c0-4.42-3.58-8-8-8"/></g><text x="56" y="25" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700">github.com/Swaraj0160</text><text x="56" y="41" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Repositories &amp; open-source builds</text><path fill="none" stroke="#d96b19" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m266 23 6 5-6 5"/></svg>

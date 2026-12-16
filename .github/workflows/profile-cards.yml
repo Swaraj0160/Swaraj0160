@@ -1,0 +1,65 @@
+name: Update GitHub Profile Cards
+
+on:
+  schedule:
+    # Daily refresh at 02:30 UTC
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - 'package.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-update:
+    # Avoid infinite loops when automated bot pushes updated SVGs
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch verified public GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch
+
+      - name: Render SVG dashboard cards & README
+        run: npm run render
+
+      - name: Validate SVGs, schemas, and links
+        run: npm run validate
+
+      - name: Run unit test suite
+        run: npm test
+
+      - name: Commit meaningful updates if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md docs/ profile/data/github-data.json profile/cards/
+          if git diff --cached --quiet; then
+            echo "No meaningful profile changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh live GitHub stats and SVG dashboard cards"
+          git push

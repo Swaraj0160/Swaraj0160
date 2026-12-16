@@ -1,0 +1,9 @@
+node_modules/
+pages-dashboard/node_modules/
+pages-dashboard/dist/
+profile/assets/source/
+docs/backup-profile-draft-README.md
+tests/screenshots/
+*.log
+.DS_Store
+

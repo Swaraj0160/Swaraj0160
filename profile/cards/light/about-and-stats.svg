@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="About Swaraj Ingale and Verified GitHub Statistics" viewBox="0 0 900 256"><style>/* Typography / Pixel assembly: short intro (0-12%), long resting state (12-100%) */
+    @keyframes pxAssemble {
+      0% { opacity: 0; transform: translateY(-6px) scale(0.75); }
+      70% { opacity: 1; transform: translateY(0) scale(1.04); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Subtle warm shimmer pass across completed elements (~8s cycle, active only 15-28%) */
+    @keyframes pxShimmerPass {
+      0%, 14% { transform: translateX(-180px); opacity: 0; }
+      18% { opacity: 0.45; }
+      28% { transform: translateX(920px); opacity: 0.45; }
+      32%, 100% { transform: translateX(920px); opacity: 0; }
+    }
+
+    /* Ambient twinkling background pixels (calm, low contrast, readable &gt;85% resting) */
+    @keyframes pxTwinkle {
+      0%, 78%, 100% { opacity: 0.28; }
+      88% { opacity: 0.92; }
+    }
+
+    /* Left-to-right contribution wave reveal (intro 0-1.6s, stays steady thereafter) */
+    @keyframes pxWaveIn {
+      0% { opacity: 0.12; transform: scale(0.72); }
+      65% { opacity: 1; transform: scale(1.06); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Controlled opacity reveal (never touches CSS transform so SVG translate() stays intact) */
+    @keyframes pxRevealUp {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Git branch path draw */
+    @keyframes pxDrawBranch {
+      0% { stroke-dashoffset: 620; opacity: 0.3; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+
+    /* Gentle cursor blink */
+    @keyframes pxCursor {
+      0%, 49% { opacity: 0.95; }
+      50%, 100% { opacity: 0.15; }
+    }
+
+    /* Subtle laptop screen activity bar */
+    @keyframes pxScreenBar {
+      0%, 80%, 100% { opacity: 0.65; }
+      90% { opacity: 1; }
+    }
+
+    .px-assemble {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+      animation: pxAssemble 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-shimmer {
+      animation: pxShimmerPass 10s ease-in-out infinite;
+    }
+    .px-spark {
+      animation: pxTwinkle 7.5s ease-in-out infinite;
+    }
+    .px-wave {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0.12;
+      animation: pxWaveIn 0.48s ease-out forwards;
+    }
+    .px-fade {
+      opacity: 0;
+      animation: pxRevealUp 0.5s ease-out forwards;
+    }
+    .px-tile {
+      opacity: 0;
+      animation: pxRevealUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-num {
+      opacity: 0;
+      animation: pxRevealUp 0.55s ease-out forwards;
+    }
+    .px-branch {
+      stroke-dasharray: 620;
+      stroke-dashoffset: 620;
+      animation: pxDrawBranch 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-node {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pxAssemble 0.45s ease-out forwards;
+    }
+    .px-blink {
+      animation: pxCursor 1.4s steps(2, start) infinite;
+    }
+    .px-glow {
+      animation: pxScreenBar 6s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .px-assemble, .px-fade, .px-tile, .px-wave, .px-branch, .px-node, .px-num, .px-blink, .px-glow, .px-spark {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      .px-shimmer { display: none !important; }
+    }</style><g><rect width="431" height="255" x=".5" y=".5" fill="#faf5eb" stroke="#e8d8c5" rx="12"/><text x="20" y="30" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700"><tspan fill="#d96b19">//</tspan> About Me</text><path stroke="#f0e4d4" d="M20 40h392"/><text x="20" y="58" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Engineering student and builder focused on</text><text x="20" y="75" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">full-stack web architectures, applied AI</text><text x="20" y="92" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">workflows, and practical data-driven software</text><text x="20" y="109" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">systems.</text><svg x="20" y="122" overflow="visible"><g class="px-fade" style="animation-delay:0.18s"><g><path fill="none" stroke="#d96b19" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="m1 6 6-3 6 3-6 3zm2 2v3.2c0 .9 1.8 1.8 4 1.8s4-.9 4-1.8V8"/></g><text x="22" y="11" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">B.Tech CSE, MIT-ADT University · BS Data Science, IIT Madras</text></g></svg><svg x="20" y="150" overflow="visible"><g class="px-fade" style="animation-delay:0.28s"><g><path fill="none" stroke="#d96b19" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="m4.5 4.5-3 3 3 3m5-6 3 3-3 3m-1.7-7-1.6 8"/></g><text x="22" y="11" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Focus: Full-Stack Systems, Applied AI &amp; Data Science</text></g></svg><svg x="20" y="178" overflow="visible"><g class="px-fade" style="animation-delay:0.38s"><g><path fill="none" stroke="#d96b19" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M8.5 2.8c2 .2 3.5 1.7 3.7 3.7-.7 2.2-2.2 4-4.2 5L5.2 8.7c1-2 2.8-3.5 5.3-5.9zm-4 5.7-2 2m4 0-2 2"/></g><text x="22" y="11" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Shipped InternHub, DHARA, KaushalSetu &amp; RepoSentinel AI</text></g></svg><svg x="20" y="206" overflow="visible"><g class="px-fade" style="animation-delay:0.48s"><g transform="translate(0 1)"><circle cx="7" cy="7" r="5" fill="none" stroke="#d96b19" stroke-width="1.4"/><circle cx="7" cy="7" r="2" fill="#d96b19"/></g><text x="22" y="11" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Principle: Deterministic engineering first; ship real systems</text></g></svg><text x="20" y="238" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">$ focus --active &quot;Full-Stack · Applied AI · Data Science&quot;<tspan fill="#d96b19" class="px-blink"> _</tspan></text></g><g><rect width="453" height="255" x="446.5" y=".5" fill="#faf5eb" stroke="#e8d8c5" rx="12"/><g transform="translate(464 16)"><rect width="3.5" height="7" y="7" fill="#b5520b" rx="1"/><rect width="3.5" height="11" x="5" y="3" fill="#d96b19" rx="1"/><rect width="3.5" height="14" x="10" fill="#ff8a24" rx="1"/></g><text x="486" y="29" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700">Stats</text><text x="882" y="28" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" text-anchor="end">LIVE PUBLIC API</text><path stroke="#f0e4d4" d="M464 40h418"/><svg width="140" height="72" x="464" y="50" overflow="visible"><g class="px-num" style="animation-delay:0.15s"><rect width="140" height="72" fill="#fffdf8" stroke="#e8d8c5" rx="9"/><rect width="5" height="5" x="128" y="8" fill="#d96b19" opacity=".65" rx="1"/><g transform="translate(12 13)"><rect width="12" height="12" x="2" y="2" fill="none" stroke="#d96b19" stroke-width="1.5" rx="2.5"/><path stroke="#d96b19" stroke-linecap="round" stroke-width="1.4" d="M5 6h6M5 9.5h4"/></g><text x="36" y="31" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700">15</text><text x="12" y="49" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Public Repos</text><text x="12" y="63" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">14 original</text></g></svg><svg width="140" height="72" x="614" y="50" overflow="visible"><g class="px-num" style="animation-delay:0.24s"><rect width="140" height="72" fill="#fffdf8" stroke="#e8d8c5" rx="9"/><rect width="5" height="5" x="128" y="8" fill="#d96b19" opacity=".65" rx="1"/><g><path fill="none" stroke="#d96b19" stroke-linejoin="round" stroke-width="1.4" d="m20 14.8 1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2.1-3.8 2.1.7-4.3-3.1-3 4.3-.6z"/></g><text x="36" y="31" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700">1</text><text x="12" y="49" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Stars Received</text><text x="12" y="63" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">1 fork</text></g></svg><svg width="140" height="72" x="464" y="132" overflow="visible"><g class="px-num" style="animation-delay:0.33s"><rect width="140" height="72" fill="#fffdf8" stroke="#e8d8c5" rx="9"/><rect width="5" height="5" x="128" y="8" fill="#d96b19" opacity=".65" rx="1"/><g transform="translate(12 13)"><circle cx="4.5" cy="4" r="1.8" fill="none" stroke="#d96b19" stroke-width="1.4"/><circle cx="11.5" cy="6" r="1.8" fill="none" stroke="#d96b19" stroke-width="1.4"/><circle cx="4.5" cy="12" r="1.8" fill="none" stroke="#d96b19" stroke-width="1.4"/><path fill="none" stroke="#d96b19" stroke-width="1.4" d="M4.5 5.8v4.4m7-2.4c0 2-2.5 2.5-7 2.5"/></g><text x="36" y="31" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700">238</text><text x="12" y="49" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Public Contribs</text><text x="12" y="63" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">225 commits · 13 repos</text></g></svg><svg width="140" height="72" x="614" y="132" overflow="visible"><g class="px-num" style="animation-delay:0.42s"><rect width="140" height="72" fill="#fffdf8" stroke="#e8d8c5" rx="9"/><rect width="5" height="5" x="128" y="8" fill="#d96b19" opacity=".65" rx="1"/><g transform="translate(12 13)"><circle cx="6.5" cy="5.5" r="2.2" fill="none" stroke="#d96b19" stroke-width="1.4"/><path fill="none" stroke="#d96b19" stroke-linecap="round" stroke-width="1.4" d="M2.5 13c0-2 1.8-3.3 4-3.3s4 1.3 4 3.3m.7-8.5a1.8 1.8 0 0 1 0 3.4m2.3 4.9c0-1.5-1-2.5-2.3-2.8"/></g><text x="36" y="31" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700">4</text><text x="12" y="49" fill="#5c5248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Followers</text><text x="12" y="63" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">7 following</text></g></svg><g transform="translate(770 92)"><rect width="6" height="6" x="6" y="14" fill="#d96b19" class="px-spark" opacity=".55" rx="1.5"/><rect width="5" height="5" x="94" y="4" fill="#ff8a24" class="px-spark" opacity=".65" rx="1" style="animation-delay:1.8s"/><rect width="6" height="6" x="108" y="34" fill="#b5520b" class="px-spark" opacity=".5" rx="1.5" style="animation-delay:3.1s"/><rect width="5" height="5" x="12" y="88" fill="#d96b19" opacity=".45" rx="1"/><path fill="#d8c8b4" stroke="#e8d8c5" stroke-width="1.2" d="m18 12 78-8v52l-78 6z"/><path fill="#26211c" d="m22 16 70-7v43l-70 5.5z"/><g class="px-glow" transform="translate(29 24)"><rect width="20" height="3.5" fill="#d96b19" opacity=".85" rx="1"/><rect width="12" height="3.5" x="24" fill="#ff8a24" opacity=".6" rx="1"/><text x="27" y="21" fill="#d96b19" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="800" text-anchor="middle">&lt;/&gt;</text><rect width="38" height="2.5" x="2" y="25" fill="#5c5248" opacity=".45" rx="1"/><rect width="26" height="2.5" x="2" y="30" fill="#b5520b" opacity=".6" rx="1"/></g><path fill="#d8c8b4" stroke="#e8d8c5" stroke-width="1.2" d="m18 62 78-6 16 30L6 94z"/><path fill="#fffdf8" stroke="#e8d8c5" d="m6 94 106-8v6L6 100z"/><rect width="6.5" height="3.5" x="18" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="27" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="36" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="45" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="54" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="63" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="72" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="81" y="68" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="20" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="29" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="38" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="47" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="56" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="65" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="74" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="83" y="74" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="22" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="31" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="40" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="49" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="58" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="67" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="76" y="80" fill="#b8a590" rx=".8"/><rect width="6.5" height="3.5" x="85" y="80" fill="#b8a590" rx=".8"/><path fill="#fffdf8" stroke="#e8d8c5" stroke-width=".8" d="m44 86 28-2 2 6-32 2z"/></g><text x="464" y="238" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">Verified public metrics · Updated 2026-12-16</text></g></svg>

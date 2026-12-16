@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Git Branch Engineering Timeline" viewBox="0 0 900 248"><style>/* Typography / Pixel assembly: short intro (0-12%), long resting state (12-100%) */
+    @keyframes pxAssemble {
+      0% { opacity: 0; transform: translateY(-6px) scale(0.75); }
+      70% { opacity: 1; transform: translateY(0) scale(1.04); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Subtle warm shimmer pass across completed elements (~8s cycle, active only 15-28%) */
+    @keyframes pxShimmerPass {
+      0%, 14% { transform: translateX(-180px); opacity: 0; }
+      18% { opacity: 0.45; }
+      28% { transform: translateX(920px); opacity: 0.45; }
+      32%, 100% { transform: translateX(920px); opacity: 0; }
+    }
+
+    /* Ambient twinkling background pixels (calm, low contrast, readable &gt;85% resting) */
+    @keyframes pxTwinkle {
+      0%, 78%, 100% { opacity: 0.28; }
+      88% { opacity: 0.92; }
+    }
+
+    /* Left-to-right contribution wave reveal (intro 0-1.6s, stays steady thereafter) */
+    @keyframes pxWaveIn {
+      0% { opacity: 0.12; transform: scale(0.72); }
+      65% { opacity: 1; transform: scale(1.06); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Controlled opacity reveal (never touches CSS transform so SVG translate() stays intact) */
+    @keyframes pxRevealUp {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Git branch path draw */
+    @keyframes pxDrawBranch {
+      0% { stroke-dashoffset: 620; opacity: 0.3; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+
+    /* Gentle cursor blink */
+    @keyframes pxCursor {
+      0%, 49% { opacity: 0.95; }
+      50%, 100% { opacity: 0.15; }
+    }
+
+    /* Subtle laptop screen activity bar */
+    @keyframes pxScreenBar {
+      0%, 80%, 100% { opacity: 0.65; }
+      90% { opacity: 1; }
+    }
+
+    .px-assemble {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0;
+      animation: pxAssemble 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-shimmer {
+      animation: pxShimmerPass 10s ease-in-out infinite;
+    }
+    .px-spark {
+      animation: pxTwinkle 7.5s ease-in-out infinite;
+    }
+    .px-wave {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0.12;
+      animation: pxWaveIn 0.48s ease-out forwards;
+    }
+    .px-fade {
+      opacity: 0;
+      animation: pxRevealUp 0.5s ease-out forwards;
+    }
+    .px-tile {
+      opacity: 0;
+      animation: pxRevealUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-num {
+      opacity: 0;
+      animation: pxRevealUp 0.55s ease-out forwards;
+    }
+    .px-branch {
+      stroke-dasharray: 620;
+      stroke-dashoffset: 620;
+      animation: pxDrawBranch 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .px-node {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pxAssemble 0.45s ease-out forwards;
+    }
+    .px-blink {
+      animation: pxCursor 1.4s steps(2, start) infinite;
+    }
+    .px-glow {
+      animation: pxScreenBar 6s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .px-assemble, .px-fade, .px-tile, .px-wave, .px-branch, .px-node, .px-num, .px-blink, .px-glow, .px-spark {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      .px-shimmer { display: none !important; }
+    }</style><rect width="899" height="247" x=".5" y=".5" fill="#faf5eb" stroke="#e8d8c5" rx="12"/><g transform="translate(20 15)"><circle cx="4" cy="4" r="2.2" fill="none" stroke="#d96b19" stroke-width="1.5"/><circle cx="4" cy="13" r="2.2" fill="none" stroke="#d96b19" stroke-width="1.5"/><circle cx="12" cy="7" r="2.2" fill="none" stroke="#ff8a24" stroke-width="1.5"/><path fill="none" stroke="#d96b19" stroke-width="1.4" d="M4 6.2v4.6m8-1.6c0 2.2-2.5 2.5-8 2.5"/></g><text x="42" y="27" fill="#262626" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700">Engineering Timeline (git log --graph)</text><text x="880" y="27" fill="#8c7e70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" text-anchor="end">main · feat/iit-m · ship/systems</text><path stroke="#f0e4d4" d="M20 39h860"/><path stroke="#b5520b" stroke-linecap="round" stroke-width="2.5" d="M44 50v160" class="px-branch"/><path fill="none" stroke="#d96b19" stroke-linecap="round" stroke-width="2" d="M44 70c0 16 32 6 32 24v72c0 18-32 25.2-32 36" class="px-branch"/><path fill="none" stroke="#ff8a24" stroke-linecap="round" stroke-width="2" d="M76 108c0 12 32 4 32 22v72" class="px-branch"/><g class="px-node" style="animation-delay:0.25s"><circle cx="44" cy="58" r="5.5" fill="#faf5eb" stroke="#b5520b" stroke-width="2.5"/><circle cx="44" cy="58" r="2.2" fill="#b5520b"/><rect width="746" height="26" x="132" y="46" fill="#fffdf8" stroke="#e8d8c5" rx="7"/><rect width="84" height="14" x="142" y="52" fill="#f7e7d4" stroke="#e2ba92" stroke-width=".8" rx="4"/><text x="184" y="62" fill="#b5520b" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" text-anchor="middle">EDUCATION</text><text x="238" y="62.5" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">B.Tech CSE (AI &amp; Analytics) — MIT-ADT University</text><text x="866" y="62" fill="#5c5248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" text-anchor="end">2024 – 2028</text></g><g class="px-node" style="animation-delay:0.39s"><path stroke="#d96b19" stroke-dasharray="3 2" stroke-width="1.5" d="M44 94h32" opacity=".7"/><circle cx="76" cy="94" r="5.5" fill="#faf5eb" stroke="#d96b19" stroke-width="2.5"/><circle cx="76" cy="94" r="2.2" fill="#d96b19"/><rect width="746" height="26" x="132" y="82" fill="#fffdf8" stroke="#e8d8c5" rx="7"/><rect width="84" height="14" x="142" y="88" fill="#f7e7d4" stroke="#e2ba92" stroke-width=".8" rx="4"/><text x="184" y="98" fill="#d96b19" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" text-anchor="middle">DUAL DEGREE</text><text x="238" y="98.5" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">BS in Data Science &amp; Applications — IIT Madras</text><text x="866" y="98" fill="#5c5248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" text-anchor="end">2025 – Present</text></g><g class="px-node" style="animation-delay:0.53s"><path stroke="#ff8a24" stroke-dasharray="3 2" stroke-width="1.5" d="M44 130h64" opacity=".7"/><circle cx="108" cy="130" r="5.5" fill="#faf5eb" stroke="#ff8a24" stroke-width="2.5"/><circle cx="108" cy="130" r="2.2" fill="#ff8a24"/><rect width="746" height="26" x="132" y="118" fill="#fffdf8" stroke="#e8d8c5" rx="7"/><rect width="84" height="14" x="142" y="124" fill="#f7e7d4" stroke="#e2ba92" stroke-width=".8" rx="4"/><text x="184" y="134" fill="#ff8a24" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" text-anchor="middle">INTERNSHIP</text><text x="238" y="134.5" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Web Developer Intern · Shipped InternHub Portal (MIT-ADT)</text><text x="866" y="134" fill="#5c5248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" text-anchor="end">Jun – Aug 2025</text></g><g class="px-node" style="animation-delay:0.67s"><path stroke="#d96b19" stroke-dasharray="3 2" stroke-width="1.5" d="M44 166h32" opacity=".7"/><circle cx="76" cy="166" r="5.5" fill="#faf5eb" stroke="#d96b19" stroke-width="2.5"/><circle cx="76" cy="166" r="2.2" fill="#d96b19"/><rect width="746" height="26" x="132" y="154" fill="#fffdf8" stroke="#e8d8c5" rx="7"/><rect width="84" height="14" x="142" y="160" fill="#f7e7d4" stroke="#e2ba92" stroke-width=".8" rx="4"/><text x="184" y="170" fill="#d96b19" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" text-anchor="middle">EXPERIENCE</text><text x="238" y="170.5" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Technical Intern — Laveric Technologies (Full-Stack SaaS)</text><text x="866" y="170" fill="#5c5248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" text-anchor="end">Jul 2026 – Present</text></g><g class="px-node" style="animation-delay:0.81s"><path stroke="#ff8a24" stroke-dasharray="3 2" stroke-width="1.5" d="M44 202h64" opacity=".7"/><circle cx="108" cy="202" r="5.5" fill="#faf5eb" stroke="#ff8a24" stroke-width="2.5"/><circle cx="108" cy="202" r="2.2" fill="#ff8a24"/><rect width="746" height="26" x="132" y="190" fill="#fffdf8" stroke="#e8d8c5" rx="7"/><rect width="84" height="14" x="142" y="196" fill="#f7e7d4" stroke="#e2ba92" stroke-width=".8" rx="4"/><text x="184" y="206" fill="#ff8a24" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" text-anchor="middle">SYSTEMS</text><text x="238" y="206.5" fill="#262626" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Open-Source Builds: DHARA, KaushalSetu, RepoSentinel AI &amp; GrantLens</text><text x="866" y="206" fill="#5c5248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" text-anchor="end">2026</text></g></svg>
