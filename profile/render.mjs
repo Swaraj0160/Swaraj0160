@@ -54,7 +54,7 @@ function buildReadme({ config, data }) {
       const repoUrl = `https://github.com/${config.username}/${proj.repo}`;
       const darkCard = `profile/cards/dark/project-${proj.repo}.svg`;
       const lightCard = `profile/cards/light/project-${proj.repo}.svg`;
-      return `<a href="${repoUrl}">${pictureTag(darkCard, lightCard, proj.title, '438')}</a>`;
+      return `<a href="${repoUrl}">${pictureTag(darkCard, lightCard, proj.title, '402')}</a>`;
     })
     .join('\n');
 
@@ -99,7 +99,7 @@ function buildReadme({ config, data }) {
       alt: `Email ${config.links.email}`,
     },
   ]
-    .map((l) => `<a href="${l.href}">${pictureTag(l.dark, l.light, l.alt, '284')}</a>`)
+    .map((l) => `<a href="${l.href}">${pictureTag(l.dark, l.light, l.alt, '264')}</a>`)
     .join('\n');
 
   return `<div align="center">
