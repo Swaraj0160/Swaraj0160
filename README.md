@@ -23,7 +23,7 @@
 </picture>
 
 <p align="center">
-  <sub>Reporting Period: <b>Last 365 Days</b> (2025-12-21 → 2026-12-22, public API scope) &nbsp;|&nbsp; Switch view: <a href="docs/CONTRIBUTIONS_2026.md">Year 2026 (245)</a> · <a href="docs/CONTRIBUTIONS_2025.md">Year 2025 (6)</a> &nbsp;|&nbsp; <a href="https://swaraj0160.github.io/Swaraj0160/">Interactive Dashboard ↗</a></sub>
+  <sub>Reporting Period: <b>Last 365 Days</b> (2025-12-21 → 2026-12-23, public API scope) &nbsp;|&nbsp; Switch view: <a href="docs/CONTRIBUTIONS_2026.md">Year 2026 (245)</a> · <a href="docs/CONTRIBUTIONS_2025.md">Year 2025 (6)</a> &nbsp;|&nbsp; <a href="https://swaraj0160.github.io/Swaraj0160/">Interactive Dashboard ↗</a></sub>
 </p>
 
 <picture>
@@ -138,7 +138,7 @@
 - **Name:** Swaraj Ingale (`@Swaraj0160`)
 - **Education:** B.Tech CSE, MIT-ADT University · BS Data Science, IIT Madras
 - **Focus:** Full-Stack Development, Applied AI, Machine Learning & Data Science
-- **Verified Public Metrics (2026-12-22):** 16 public repositories (15 original) · 1 star · 245 contributions in the last year (45 active days, longest streak 4 days) · 4 followers.
+- **Verified Public Metrics (2026-12-23):** 16 public repositories (15 original) · 1 star · 245 contributions in the last year (45 active days, longest streak 4 days) · 4 followers.
 
 ### Featured Projects Directory & Live Demos
 - **[InternHub — University Internship Portal](https://github.com/Swaraj0160/Internship-Management-System)** (`PHP` · ★ 1) · [Live Demo](https://mitinternship.online/) — University-wide internship management platform powering weekly reports, faculty rubric evaluations, and risk insights.
